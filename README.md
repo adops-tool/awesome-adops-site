@@ -494,6 +494,7 @@ A curated directory of practical resources for advertising operations (AdOps), a
 ![Developer Tools](image/dot_4.gif) [JWT.io](https://jwt.io/) - Decode and inspect JSON Web Tokens.  
 ![Developer Tools](image/dot_5.gif) [LambdaTest](https://www.lambdatest.com/) - Cross-browser testing platform.  
 ![Developer Tools](image/dot_1.gif) [mitmproxy](https://mitmproxy.org/) - Open-source interactive HTTPS proxy.  
+![Developer Tools](image/dot_2.gif) [Mula MCP](https://mcp.makemula.ai/) - Model Context Protocol server for digital publisher AdOps, GAM 360 draft staging, Prebid audits, CTV/SSAI verification, and launch tearsheets.  
 ![Developer Tools](image/dot_2.gif) [mxmCherry/openrtb](https://github.com/mxmCherry/openrtb) - OpenRTB Go library.  
 ![Developer Tools](image/dot_3.gif) [ngrok](https://ngrok.com/) - Secure tunnels to local development services.  
 ![Developer Tools](image/dot_4.gif) [Open Measurement Android](https://github.com/InteractiveAdvertisingBureau/Open-Measurement-ReferenceApp-Android) - Reference app for the Open Measurement SDK on Android.  
