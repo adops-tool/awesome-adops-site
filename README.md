@@ -572,6 +572,7 @@ A curated directory of practical resources for advertising operations (AdOps), a
 ![Research](image/dot_1.gif) [Apptopia](https://www.apptopia.com/) - Mobile app market and competitive intelligence.  
 ![Research](image/dot_2.gif) [BuiltWith](https://builtwith.com/) - Technology profiling and web intelligence.  
 ![Research](image/dot_3.gif) [data.ai](https://www.data.ai/) - Mobile app market intelligence.  
+![Research](image/dot_1.gif) [Google Ads Transparency API](https://alphaosint.com/sources/google-ads-transparency-api/) - Unofficial API that lists any advertiser's ads from the Google Ads Transparency Center, with format, first and last shown dates, days running and a preview link.  
 ![Research](image/dot_4.gif) [Jounce Media](https://www.jouncemedia.com/) - Programmatic supply-chain research and analysis.  
 ![Research](image/dot_5.gif) [MediaRadar](https://www.mediaradar.com/) - Advertising sales and competitive intelligence.  
 ![Research](image/dot_1.gif) [MixRank](https://mixrank.com/) - App, company, and advertising intelligence.  
