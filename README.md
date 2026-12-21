@@ -429,6 +429,7 @@ A curated directory of practical resources for advertising operations (AdOps), a
 ![Creative](image/dot_2.gif) [HTML5 Ads Validator](https://h5validator.appspot.com/adwords/asset) - Validate HTML5 Google Ads assets.  
 ![Creative](image/dot_3.gif) [Innovid](https://www.innovid.com/) - Omnichannel ad serving, creative, and CTV measurement (includes Flashtalking).  
 ![Creative](image/dot_4.gif) [Jivox](https://www.jivox.com/) - Personalized digital advertising and creative automation.  
+![Creative](image/dot_2.gif) [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - Compare LinkedIn and Meta ad creative with the landing pages each ad links to.  
 ![Creative](image/dot_5.gif) [Rich Media Gallery Tools](https://richmediagallery.com/tools/) - Rich-media creative resources and utilities.  
 ![Creative](image/dot_1.gif) [Squoosh](https://squoosh.app/) - Browser-based image compression and conversion.  
 ![Creative](image/dot_2.gif) [TinyPNG](https://tinypng.com/) - Compress PNG and JPEG assets.
