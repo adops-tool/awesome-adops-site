@@ -250,7 +250,6 @@ A curated directory of practical resources for advertising operations (AdOps), a
 ![Video](image/dot_1.gif) [JW Player Ad Tester](https://developer-tools.jwplayer.com/ad-tester/) - Test video advertising integrations.  
 ![Video](image/dot_2.gif) [Primis](https://primis.tech/) - Video discovery and monetization platform.  
 ![Video](image/dot_3.gif) [Publica](https://getpublica.com/) - CTV ad platform and monetization.  
-![Video](image/dot_4.gif) [Radiant Media Player VAST Inspector](https://www.radiantmediaplayer.com/vast-inspector.html) - Inspect VAST ad responses.  
 ![Video](image/dot_5.gif) [Shaka Player demo](https://shaka-player-demo.appspot.com/) - Demo and test suite for Shaka Player.  
 ![Video](image/dot_1.gif) [SpringServe](https://www.springserve.com/) - Video ad serving and monetization.  
 ![Video](image/dot_2.gif) [SpringServe VAST tester](https://springserve.com/vast-tag-tester/) - Test VAST tags in a video player.  
