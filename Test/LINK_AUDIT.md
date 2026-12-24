@@ -8,6 +8,7 @@
 - **Audit date:** 2026-12-24
 - **Checker:** `scripts/check_links.py` (the repository's own tool), run in CI over the whole file
 - **Coverage:** 501 unique HTTP(S) URLs plus every local file, heading anchor and badge
+- **Full runs:** 2 (results below are merged across all runs)
 - **Independent re-check:** doubtful URLs were fetched again from a second, separate network
 
 This file is intentionally **not** part of the automated link check: it documents URLs
@@ -21,7 +22,7 @@ that are expected to fail or to be unreachable for automated clients.
 | ✖ error | 5 | connection/TLS/5xx failures — **kept**, listed below |
 | ⚠ blocked | 21 | bot protection (403/429) — **kept**, listed below |
 | ↪ redirect | 69 | answers with 2xx after redirect — **kept** |
-| ✓ ok | 403 | verified working |
+| ✓ ok | 404 | verified working |
 | · allowlisted | 3 | hosts excluded by policy — listed below |
 
 ## 1. Connection failures (not conclusively dead)
@@ -31,11 +32,11 @@ definitive "gone" answer (404/410), so they were **left in the list**.
 
 | Location | URL | Observed failures | Independent re-check |
 | --- | --- | --- | --- |
-| README.md:172 | <https://www.automatad.com/> | RemoteDisconnected: Remote end closed connection without response | loads (redirects to mile.tech) |
-| README.md:184 | <https://www.kiosked.com/> | URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> | still failing — HTTP 500 |
-| README.md:208 | <https://www.sonobi.com/> | HTTP 502 | loads |
-| README.md:220 | <https://www.yieldmo.com/> | RemoteDisconnected: Remote end closed connection without response | loads |
-| README.md:408 | <https://www.lineup.com/> | RemoteDisconnected: Remote end closed connection without response | loads |
+| README.md:172 | <https://www.automatad.com/> | RemoteDisconnected: Remote end closed connection without response (failed in 2/2 runs) | loads (redirects to mile.tech) |
+| README.md:184 | <https://www.kiosked.com/> | URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> (failed in 2/2 runs) | still failing — HTTP 500 |
+| README.md:208 | <https://www.sonobi.com/> | HTTP 502 (failed in 1/2 runs) | loads |
+| README.md:220 | <https://www.yieldmo.com/> | RemoteDisconnected: Remote end closed connection without response (failed in 2/2 runs) | loads |
+| README.md:408 | <https://www.lineup.com/> | RemoteDisconnected: Remote end closed connection without response (failed in 2/2 runs) | loads |
 
 ## 2. Blocked by bot protection (HTTP 403/429)
 
@@ -93,7 +94,7 @@ even though the URL still opens.
 | <https://segment.com/> | <https://www.twilio.com/en-us/segment> | Now lands on the Twilio Segment page. |
 | <https://shaka-player-demo.appspot.com/> | <https://shaka-project.github.io/shaka-player-release/> | Demo moved to shaka-project.github.io. |
 | <https://springserve.com/vast-tag-tester/> | <https://www.magnite.com/> | The VAST tester tool page is gone; lands on the Magnite homepage. |
-| <https://tagmanager.google.com/> | <https://accounts.google.com/v3/signin/identifier?continue=https://tagmanager.google.com/&followup=https://tagmanager.google.com/&passive=1209600&service=analytics&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1093112387:1798137118798362> | Lands on a Google sign-in page. |
+| <https://tagmanager.google.com/> | <https://accounts.google.com/v3/signin/identifier?continue=https://tagmanager.google.com/&followup=https://tagmanager.google.com/&passive=1209600&service=analytics&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-921739456:1798137530563138> | Lands on a Google sign-in page. |
 | <https://videojs.com/> | <https://videojs.org/> | Now lands on videojs.org. |
 | <https://www.aditude.io/> | <https://www.aditude.com/> | Now lands on aditude.com. |
 | <https://www.adlightning.com/> | <https://boltive.com/> | Now lands on a different brand domain (boltive.com). |
@@ -104,7 +105,7 @@ even though the URL still opens.
 | <https://www.creatopy.com/> | <https://www.thebrief.ai/> | Now lands on a different brand domain (thebrief.ai). |
 | <https://www.fyber.com/> | <https://www.digitalturbine.com/> | Now lands on the Digital Turbine homepage. |
 | <https://www.geniee.co.jp/en/> | <https://en.geniee.co.jp/> | Now lands on en.geniee.co.jp. |
-| <https://www.google.com/adsense/> | <https://accounts.google.com/v3/signin/identifier?continue=https://adsense.google.com/adsense/login?continue%3Dhttps://adsense.google.com/adsense/&followup=https://adsense.google.com/adsense/login?continue%3Dhttps://adsense.google.com/adsense/&osid=1&passive=1209600&service=adsense&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-718013324:1798137111999901> | Lands on a Google sign-in page. |
+| <https://www.google.com/adsense/> | <https://accounts.google.com/v3/signin/identifier?continue=https://adsense.google.com/adsense/login?continue%3Dhttps://adsense.google.com/adsense/&followup=https://adsense.google.com/adsense/login?continue%3Dhttps://adsense.google.com/adsense/&osid=1&passive=1209600&service=adsense&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S19552609:1798137525415057> | Lands on a Google sign-in page. |
 | <https://www.habu.com/> | <https://liveramp.com/> | Now lands on the LiveRamp homepage. |
 | <https://www.is.com/> | <https://unity.com/grow> | Now lands on a Unity page. |
 | <https://www.jivox.com/> | <https://davincicommerce.ai/> | Now lands on a different brand domain (davincicommerce.ai). |
