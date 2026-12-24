@@ -571,6 +571,7 @@ A curated directory of practical resources for advertising operations (AdOps), a
 ![Research](image/dot_4.gif) [AppBrain](https://www.appbrain.com/) - Android app market data and advertising insights.  
 ![Research](image/dot_5.gif) [Appfigures](https://appfigures.com/) - App analytics, rankings, and market intelligence.  
 ![Research](image/dot_1.gif) [Apptopia](https://www.apptopia.com/) - Mobile app market and competitive intelligence.  
+![Research](image/dot_4.gif) [B2B Sponsorship Index](https://b2binfluencer.marketing/research/sponsorship-index/) - Tracks brand appearances in newsletters, podcasts and social posts, including affiliate mentions.  
 ![Research](image/dot_2.gif) [BuiltWith](https://builtwith.com/) - Technology profiling and web intelligence.  
 ![Research](image/dot_3.gif) [data.ai](https://www.data.ai/) - Mobile app market intelligence.  
 ![Research](image/dot_1.gif) [Google Ads Transparency API](https://alphaosint.com/sources/google-ads-transparency-api/) - Unofficial API that lists any advertiser's ads from the Google Ads Transparency Center, with format, first and last shown dates, days running and a preview link.  
