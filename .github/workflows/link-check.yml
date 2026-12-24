@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write
 
 concurrency:
   group: link-check-${{ github.ref }}
@@ -47,12 +48,24 @@ jobs:
             --github-annotations
             --github-summary
           )
-          if [ "${GITHUB_EVENT_NAME}" = "pull_request" ] && [ -n "${PR_BASE_SHA}" ]; then
-            # Pull requests only check the links they add or edit, so pre-existing
-            # rot never blocks an unrelated contribution.
-            args+=(--changed-only --base "${PR_BASE_SHA}")
-          fi
           python3 scripts/check_links.py "${args[@]}"
+
+      - name: Publish the report as a PR comment
+        if: always() && github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          { echo "<!-- link-report -->"; cat link-report.md; } > comment-body.md
+          existing=$(gh api "repos/${{ github.repository }}/issues/${PR_NUMBER}/comments" \
+            --jq '[.[] | select(.body | startswith("<!-- link-report -->")) | .id] | first // empty')
+          if [ -n "${existing}" ]; then
+            gh api -X PATCH "repos/${{ github.repository }}/issues/comments/${existing}" \
+              -F body=@comment-body.md > /dev/null
+          else
+            gh pr comment "${PR_NUMBER}" --body-file comment-body.md
+          fi
 
       - name: Upload the report
         if: always()
