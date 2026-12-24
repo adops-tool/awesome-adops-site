@@ -49,6 +49,8 @@ jobs:
             --github-summary
           )
           python3 scripts/check_links.py "${args[@]}"
+          python3 scripts/check_links.py README.md CONTRIBUTING.md \
+            --format json --output link-report.json --quiet || true
 
       - name: Publish the report as a PR comment
         if: always() && github.event_name == 'pull_request'
@@ -57,7 +59,14 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           set -euo pipefail
-          { echo "<!-- link-report -->"; cat link-report.md; } > comment-body.md
+          {
+            echo "<!-- link-report -->"
+            cat link-report.md
+            echo
+            echo "### Redirects"
+            echo
+            jq -r '.results[] | select(.status=="redirect") | "- \(.url) → \(.final_url)"' link-report.json
+          } > comment-body.md
           existing=$(gh api "repos/${{ github.repository }}/issues/${PR_NUMBER}/comments" \
             --jq '[.[] | select(.body | startswith("<!-- link-report -->")) | .id] | first // empty')
           if [ -n "${existing}" ]; then
