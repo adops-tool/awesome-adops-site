@@ -117,7 +117,7 @@ A curated directory of practical resources for advertising operations (AdOps), a
 ![Ad Serving](image/dot_3.gif) [GPT samples](https://developers.google.com/publisher-tag/samples) - Publisher Tag implementation examples.  
 ![Ad Serving](image/dot_4.gif) [Revive Adserver](https://www.revive-adserver.com/) - Open-source ad serving platform.  
 ![Ad Serving](image/dot_5.gif) [Revive Adserver GitHub](https://github.com/revive-adserver/revive-adserver) - Source code for Revive Adserver.  
-![Ad Serving](image/dot_1.gif) [Səda Ads](https://sedaads.com/) - Self-serve ad network for small websites and advertisers.
+![Ad Serving](image/dot_1.gif) [UltraTechAI Ad Network](https://sedaads.com/) - Self-serve ad network for small websites and advertisers.
 
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
 
