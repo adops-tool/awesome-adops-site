@@ -421,6 +421,7 @@ A curated directory of practical resources for advertising operations (AdOps), a
 ![Creative](image/dot_4.gif) [Creatopy](https://www.creatopy.com/) - Ad design and creative production platform.  
 ![Creative](image/dot_5.gif) [DFP GPT Inspector](https://dfpgpt.appspot.com/) - Inspect Google Publisher Tag requests.  
 ![Creative](image/dot_1.gif) [FFmpeg](https://ffmpeg.org/) - Multimedia processing toolkit for video and audio.  
+![Creative](image/dot_4.gif) [GenPlenty](https://genplenty.com/) - Animate product photos into short video ads using motion prompts.  
 ![Creative](image/dot_2.gif) [Google Ads Lighthouse plugin](https://github.com/googleads/publisher-ads-lighthouse-plugin) - Audit publisher ad performance with Lighthouse.  
 ![Creative](image/dot_3.gif) [Google Studio hosted libraries](https://support.google.com/richmedia/answer/6307288) - Google-hosted JavaScript libraries for HTML5 ad creatives.  
 ![Creative](image/dot_4.gif) [Google Web Designer](https://webdesigner.withgoogle.com/) - Create HTML5 ads and other web content.  
